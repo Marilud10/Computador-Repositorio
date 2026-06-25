@@ -1,0 +1,69 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px; color: rgb(124, 3, 65);
+}
+
+.card-h2 {
+    background-color: rgb(235, 226, 216);
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid rgb(233, 113, 159);
+    border-radius: 18px;
+   
+}
+.card-p {
+    line-height: 1.7;
+    color: rgb(245, 161, 173);
+    font-style: italic;
+}
+
+.link {
+    color: blueviolet;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+
+
+
+.intro {
+    text-align: center;
+}
+
+.hero h1 {
+    letter-spacing: 1px;
+}
+.long-text {
+    overflow-wrap: break-word;
+    word-break: break-all;
+}
+
+
+
+
+.stills-list {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+.stills-list li {
+    margin-bottom: 8px;
+}
+.stills-list li::marker {
+    color: rgb(212, 20, 94);
+}
+
+
+
+
+.progress-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.progress-table th, .progress-table td {
+    border: 1px; color: rgb(49, 23, 23);
+    padding: 12px;
+    text-align: left;
+}
+.progress-table th {
+    background-color: rgb(165, 42, 83); color: rgb(255, 255, 255);
+}

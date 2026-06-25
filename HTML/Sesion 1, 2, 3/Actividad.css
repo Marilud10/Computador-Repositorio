@@ -1,0 +1,38 @@
+body {
+    background-image: url(imagenes/Fondo\ actoividad.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-content: center;
+}
+header {
+    background-image:url(imagenes/Moda/coleccion-de-figurines-Javier-Garrido.jpg);
+    color: rgb(80, 15, 24);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+.container1 {
+    width: 880px;
+    padding: 20px;
+    margin-top: 20px;
+    color: rgb(40, 39, 48);
+
+    border: 2px solid rgb(28, 14, 39);
+
+    background-image: url(imagenes/Moda/colores.jpg);
+    border-radius: 10px;
+}
+table img {
+    width: 150px;
+    height: 200px;
+}
+
+.container2 {
+    width: 880px;
+    padding: 20px;
+    margin-top: 20px;
+    color: rgb(12, 26, 29);
+
+    border: 2px solid rgb(28, 14, 39);
+    background-image: url(imagenes/Moda/Azules2.png);
+    border-radius: 10px;
+}

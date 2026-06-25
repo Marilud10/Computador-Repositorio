@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de registro creado con HTML para practicar listas, tablas, citas y formularios">
+    <meta name="author" content="Marilud Uribe Prada">
+    <title>MODA</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+        
+    <link rel="stylesheet" href="Actividad.css">
+</head>
+
+<body>
+    <main> <center>
+    <header id="INICIO">
+        <img src="imagenes/Moda/15f8d95466dea0f7e077705fcc29b702.gif" alt="Moda" width="200">
+
+        <h1>Moda En Diferentes Estilos</h1>
+
+        <p>
+            La historia de la moda es el reflejo de la evolución humana.</p>
+
+        <nav aria-label="Navegación principal">
+            <a href="#programa">Programa</a>
+            <a href="#tipo">Tipo</a>
+            <a href="#frase">Frase</a>
+            <a href="#registro">Registro</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    
+    <div class="container1">
+        <section id="programa">
+
+            <h2>Programa de aprendizaje</h2>
+
+            <p>
+                Este programa está diseñado para estudiantes que inician desde cero
+                y quieren aprender a construir páginas web Paso a paso.
+            </p>
+        </section>
+    </div>      
+           
+
+            <h3>¿Qué veremos en esta Pagina?</h3>
+
+            <ul>
+                <li>Los paises mas importantes en la industria de la moda.
+                    Teniendo en cuenta lo que encontre en el buscador sobre 
+                    esos paises. 
+                </li>
+            </ul>
+
+            <h3>Cosas quie deberoia saber sobre la moda</h3>
+
+            <ol>
+                <li>Impacto del ciclo comercial.</li>
+                <li>Grio hacia la sostenibilidad.</li>
+                <li>Revolucion tecnologica.</li>
+                <li>Fuerza del mercado local.</li>
+            </ol>
+
+        </section>
+
+        <section id="tipo">
+
+            <h2>Tipos de moda</h2>
+
+            <p>
+                La siguiente tabla es sobre estilos de moda importantes. 
+            </p>
+
+            <table border="1">
+
+                <tr>
+                    <th>Pais</th>
+                    <th>Importancia en la moda</th>
+                    <th>Diseñadores importantes</th>
+                    <th>Imagen representativa</th>
+                </tr>
+
+                <tr>
+                    <td>Francia</td>
+                    <td>Es reconocida históricamente como la cuna de la alta costura. Su capital, París, es considerada la capital mundial de la moda</td>
+                    <td>Christian Dior,Coco Chanel, Yves Saint Laurent.</td>
+                    <td><img src="imagenes/Moda/Francia.jpg"></td>
+                </tr>
+
+                <tr>
+                    <td>Italia</td>
+                    <td>Famosa mundialmente por su exquisita artesanía y por establecer tendencias globales. Milán es su principal referente y una de las cuatro grandes capitales.</td>
+                    <td>Giorgio Armani, Gianni Versace, Valentino Garavani.</td>
+                    <td><img src="imagenes/Moda/Italia.avif"></td>
+                </tr>
+
+                <tr>
+                    <td>Estados Unidos</td>
+                    <td>El gigante comercial de la industria, impulsado por el marketing y un enfoque en el estilo de vida, la ropa casual y el prêt-à-porter. Nueva York destaca con su prestigiosa semana de la moda</td>
+                    <td>Ralph Lauren, Tom Ford, Donna Karan.</td>
+                    <td><img src="imagenes/Moda/estado unidos.jpeg"></td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <div class="container2">
+            <section id="frase">
+
+            <h2>Frase de inspiración</h2>
+
+            <blockquote cite="https://developer.mozilla.org/es/docs/Web/HTML">
+
+                <p>
+                    "Las modas se desvanecen, el estilo es eterno.                
+                </p>
+                <footer>
+                    Fuente: <cite>Yves Saint Laurent</cite>
+                </footer>
+
+            </blockquote>
+
+            </section>
+        </div>
+
+        <section id="registro">
+
+            <h2>Formulario de registro</h2>
+
+            <p>
+                Completa tus datos para participar en la experiencia Tech Campus.
+            </p>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="nombre">Nombre completo:</label><br>
+
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ejemplo: Ana Pérez" 
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+
+                    <input 
+                        type="email" 
+                        id="correo" 
+                        name="correo" 
+                        placeholder="nombre@correo.com" 
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="telefono">Teléfono:</label><br>
+
+                    <input 
+                        type="tel" 
+                        id="telefono" 
+                        name="telefono" 
+                        placeholder="3001234567"
+                    >
+                </p>
+
+                <p>
+                    <label for="cancion-interes">Cancion de interés:</label><br>
+
+                    <select id="cancion-interes" name="cancion-interes" required>
+
+                        <option value="">Selecciona una opción</option>
+
+                        <option value="Mikrokosmos">
+                            Mikrokosmos
+                        </option>
+
+                        <option value="Butterfly">
+                            Butterfly
+                        </option>
+
+                        <option value="Run">
+                            Run
+                        </option>
+
+                    </select>
+                </p>
+
+                <p>Modalidad preferida:</p>
+
+                <p>
+                    <input 
+                        type="radio" 
+                        id="presencial" 
+                        name="modalidad" 
+                        value="presencial"
+                    >
+
+                    <label for="presencial">Presencial</label>
+                </p>
+
+                <p>
+                    <input 
+                        type="radio" 
+                        id="virtual" 
+                        name="modalidad" 
+                        value="virtual"
+                    >
+
+                    <label for="virtual">Virtual</label>
+                </p>
+
+                <fieldset>
+
+                    <legend>Intereses del estudiante</legend>
+
+                    <p>
+                        <input 
+                            type="checkbox" 
+                            id="frontend" 
+                            name="intereses" 
+                            value="frontend"
+                        >
+
+                        <label for="frontend">
+                            Diseño de páginas web
+                        </label>
+                    </p>
+
+                    <p>
+                        <input 
+                            type="checkbox" 
+                            id="formularios" 
+                            name="intereses" 
+                            value="formularios"
+                        >
+
+                        <label for="formularios">
+                            Formularios y recolección de datos
+                        </label>
+                    </p>
+
+                    <p>
+                        <input 
+                            type="checkbox" 
+                            id="proyectos" 
+                            name="intereses" 
+                            value="proyectos"
+                        >
+
+                        <label for="proyectos">
+                            Crear proyectos reales
+                        </label>
+                    </p>
+
+                    <p>
+                        <input 
+                            type="checkbox" 
+                            id="musica" 
+                            name="intereses" 
+                            value="musica"
+                        >
+
+                        <label for="musica">
+                            Escuchar musica favorita
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <label for="comentarios">Comentarios:</label><br>
+
+                    <textarea 
+                        id="comentarios" 
+                        name="comentarios" 
+                        rows="5" 
+                        cols="40"
+                        placeholder="Cuéntanos qué esperas aprender..."
+                    ></textarea>
+                </p>
+
+                <input 
+                    type="hidden" 
+                    name="origen" 
+                    value="sesion-html-2"
+                >
+
+                <p>
+                    <button type="submit">
+                        Enviar registro
+                    </button>
+
+                    <button type="reset">
+                        Limpiar formulario
+                    </button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>
+                Correo: mariludft10@gmail.com
+            </p>
+
+            <p>
+                Teléfono: 3213739030
+            </p>
+
+        </section>
+
+    </main>
+</center>
+</body>
+</html>

@@ -1,0 +1,118 @@
+.caja-px {
+    width: 300px;
+    padding: 20px;
+    background-color: blue;
+    color: white;
+}
+
+.contenedor1 {
+    width: 500px;
+    background-color: lightgray;
+}
+
+.caja-porcentaje {
+    width: 50%;
+    background-color: green;
+    color: white;
+}
+
+
+
+.titulo {
+    font-size: 2rem;
+}
+
+.seccion-vertical{
+    height: 60vh;
+    background-color: purple;
+    color: white;
+    display: flex; /* Añadido para centrar texto */
+    align-items: center; /* Añadido centrar texto */
+    justify-content: center; /* Añadido centrar text */
+}
+
+.caja-vw {
+    width: 50vw;
+    background-color: rgb(255, 166, 0);
+}
+
+.bloque {
+    display: block;
+    background-color: rgb(120, 165, 180);
+    padding: 18px;
+    margin-bottom: 10px;
+    color: #5f4c4c;
+    }
+
+.inline {
+    display: inline;
+    background-color: rgb(185, 235, 196);
+    padding: 10px;
+    margin: 5px; /* Margin horizontal */
+    border-radius: 5px;
+    }
+
+.etiqueta {
+    display: inline-block;
+    padding: 10px 14px;
+    background-color: #dbeafe;
+    margin-right: 5px;
+    border-radius: 5px;
+    color: #333;
+}
+
+.visible {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+.oculto {
+    display: none;
+}
+
+.static { 
+    position: static; 
+    background-color: lightgray; }
+
+.relative { 
+    position: relative; 
+    top: 20px; 
+    left: 20px; 
+    background-color: lightgreen; }
+
+.fixed-box { 
+    position: fixed; 
+    bottom: 10px; 
+    right: 10px; 
+    background-color: purple; 
+    color: white; 
+    padding: 10px; }
+
+.menu { 
+    position: sticky; 
+    top: 0; 
+    background-color: orange; 
+    padding: 15px; }
+
+.caja { 
+    padding: 20px; 
+    margin: 10px; }
+
+.contenedor { height: 200px; }
+
+.espacio { height: 10px; }
+
+.cards-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.caja-flex {
+    background-color: rgb(106, 80, 255);
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}

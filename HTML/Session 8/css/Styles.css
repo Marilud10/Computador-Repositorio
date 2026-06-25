@@ -1,0 +1,185 @@
+body {
+    background-image: url(../Imagen/1.4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    color: rgb(11, 11, 121);
+    font-family: 'Times New Roman', Times, serif; 
+}
+
+section {
+    background-color: rgb(215, 227, 250);
+    color:black;
+    border-radius: 10px;
+    padding: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 100px;   
+}
+
+.boton {
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    cursor: pointer;
+    margin: 10px;
+    transition-delay: 0.1s;
+
+    transition: all 3s ease 1s;
+    
+
+}
+.boton:hover {
+    background-color: rgb(28, 185, 206);
+    color: black;
+    transform: scale(1.1) rotate(2deg);
+}
+
+
+.boton-cubic-bezier {
+    background-color: rgb(255, 0, 191);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    cursor: pointer;
+    margin: 10px;
+    transition-delay: 0.1s;
+
+    transition: all 1s cubic-bezier(0.68);
+ }
+.boton-cubic-bezier:hover {
+    background-color: crimson;
+    color: black;
+    transform: scale(1.1) rotate(4deg);
+}
+
+
+
+.boton-step {
+    background-color: rgb(255, 0, 191);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    cursor: pointer;
+    margin: 10px;
+
+    transition: all 1s steps(10);
+ }
+.boton-step:hover {
+    background-color: crimson;
+    color: black;
+    transform: scale(1.1) rotate(4deg);
+}
+
+
+
+
+
+
+.boton-animacion {
+    background-color: rgb(61, 161, 128);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    cursor: pointer;
+    margin: 10px;
+
+    animation: movimiento 5s ease-out infinite;
+
+}
+
+@keyframes maryAnimacion {
+    from {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.icono-reto {
+    display: block;
+    animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes movimiento {
+
+    0%{
+        transform: translateX(0);
+        background: blue;
+    }
+
+    33%{
+        transform: translateX(100px);
+        background: red;
+    }
+
+    66%{
+        transform: translateX(200px);
+        background: green;
+    }
+
+    100%{
+        transform: translateX(300px);
+        background: blue;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:5px;
+    background-color: rgb(100, 194, 237);
+    border-radius: 20px;
+    padding: 10px;
+
+
+}
+
+.card img{
+    width: 70%;
+    transition: all 1s;
+}
+.card img:hover {
+    transform: scale(1.1) rotate(4deg);
+}

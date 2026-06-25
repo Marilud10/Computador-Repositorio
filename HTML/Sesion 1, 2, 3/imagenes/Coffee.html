@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de registro creado con HTML para practicar listas, tablas, citas y formularios">
+    <meta name="author" content="Marilud Uribe Prada">
+    <title>Coffee</title>
+    <link rel="icon" href="http://127.0.0.1:5500/assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header id="INICIO">
+        <img src="Coffee_files/1.webp" alt="Logo de Tech Campus" width="120">
+
+        <h1>Magic Shot</h1>
+
+        <p>
+            Aprende HTML construyendo una página para presentar información y guardar datos.
+        </p>
+
+        <nav aria-label="Navegación principal">
+            <a href="#programa">Programa</a>
+            <a href="#horario">Horario</a>
+            <a href="#frase">Frase</a>
+            <a href="#registro">Registro</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="programa">
+
+            <h2>Programa de aprendizaje</h2>
+
+            <p>
+                Este programa está diseñado para estudiantes que inician desde cero
+                y quieren aprender a construir páginas web Paso a paso.
+            </p>
+
+            <hr>
+
+            <h3>¿Qué veremos en esta sesión?</h3>
+
+            <ul>
+                <li>Separadores para organizar el contenido.</li>
+                <li>Listas para mostrar ideas o pasos.</li>
+                <li>Tablas para presentar información ordenada.</li>
+                <li>Formularios para recolectar datos del usuario.</li>
+            </ul>
+
+            <h3>Pasos para participar</h3>
+
+            <ol>
+                <li>Leer la información del programa.</li>
+                <li>Revisar el horario disponible.</li>
+                <li>Completar el formulario de registro.</li>
+                <li>Confirmar los datos antes de enviar.</li>
+            </ol>
+
+        </section>
+
+        <section id="horario">
+
+            <h2>Horario sugerido</h2>
+
+            <p>
+                La siguiente tabla resume la distribución de la sesión práctica.
+            </p>
+
+            <table border="1">
+
+                <tbody><tr>
+                    <th>Momento</th>
+                    <th>Actividad</th>
+                    <th>Duración</th>
+                </tr>
+
+                <tr>
+                    <td>Inicio</td>
+                    <td>Explicación de listas, tablas y formularios</td>
+                    <td>30 minutos</td>
+                </tr>
+
+                <tr>
+                    <td>Práctica guiada</td>
+                    <td>Construcción de la página Registro Tech Campus</td>
+                    <td>90 minutos</td>
+                </tr>
+
+                <tr>
+                    <td>Cierre</td>
+                    <td>Revisión, preguntas y reto final</td>
+                    <td>30 minutos</td>
+                </tr>
+
+            </tbody></table>
+
+        </section>
+
+        <section id="frase">
+
+            <h2>Frase de inspiración</h2>
+
+            <blockquote cite="https://developer.mozilla.org/es/docs/Web/HTML">
+
+                <p>
+                    HTML es el lenguaje que estructura el contenido de la web.
+                </p>
+
+                <footer>
+                    Fuente: <cite>MDN Web Docs</cite>
+                </footer>
+
+            </blockquote>
+
+        </section>
+
+        <section id="registro">
+
+            <h2>Formulario de registro</h2>
+
+            <p>
+                Completa tus datos para participar en la experiencia Tech Campus.
+            </p>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="nombre">Nombre completo:</label><br>
+
+                    <input type="text" id="nombre" name="nombre" placeholder="Ejemplo: Ana Pérez" required="">
+                </p>
+
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+
+                    <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required="">
+                </p>
+
+                <p>
+                    <label for="telefono">Teléfono:</label><br>
+
+                    <input type="tel" id="telefono" name="telefono" placeholder="3001234567">
+                </p>
+
+                <p>
+                    <label for="cancion-interes">Programa de interés:</label><br>
+
+                    <select id="cancion-interes" name="cancion-interes" required="">
+
+                        <option value="" selected="selected">Selecciona una opción</option>
+
+                        <option value="Mikrokosmos">
+                            Mikrokosmos
+                        </option>
+
+                        <option value="Butterfly">
+                            Butterfly
+                        </option>
+
+                        <option value="Run">
+                            Run
+                        </option>
+
+                    </select>
+                </p>
+
+                <p>Modalidad preferida:</p>
+
+                <p>
+                    <input type="radio" id="presencial" name="modalidad" value="presencial">
+
+                    <label for="presencial">Presencial</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="virtual" name="modalidad" value="virtual">
+
+                    <label for="virtual">Virtual</label>
+                </p>
+
+                <fieldset>
+
+                    <legend>Intereses del estudiante</legend>
+
+                    <p>
+                        <input type="checkbox" id="frontend" name="intereses" value="frontend">
+
+                        <label for="frontend">
+                            Diseño de páginas web
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="formularios" name="intereses" value="formularios">
+
+                        <label for="formularios">
+                            Formularios y recolección de datos
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="proyectos" name="intereses" value="proyectos">
+
+                        <label for="proyectos">
+                            Crear proyectos reales
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <label for="comentarios">Comentarios:</label><br>
+
+                    <textarea id="comentarios" name="comentarios" rows="5" cols="40" placeholder="Cuéntanos qué esperas aprender..."></textarea>
+                </p>
+
+                <input type="hidden" name="origen" value="sesion-html-2">
+
+                <p>
+                    <button type="submit">
+                        Enviar registro
+                    </button>
+
+                    <button type="reset">
+                        Limpiar formulario
+                    </button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>
+                Correo: mariludft10@gmail.com
+            </p>
+
+            <p>
+                Teléfono: 3213739030
+            </p>
+
+        </section>
+
+    </main>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>

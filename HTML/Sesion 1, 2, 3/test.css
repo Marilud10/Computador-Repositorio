@@ -1,0 +1,33 @@
+:root {
+    --colorh3: rgb(67, 0, 223);
+}
+
+h3 {
+    color: var(--colorh3);
+}
+
+.ejemplo {
+    color: rgb(71, 0, 71);
+}
+
+#unico {
+        color: rgb(93, 122, 219);
+    }
+
+.container {
+
+    width: 800px;
+    height: 120px;
+
+    border: 2px solid rgb(252, 131, 187);
+
+    background: linear-gradient(to right, #ffa5d7, #f8cdda);
+
+    padding: 20px;
+
+    color: rgb(68, 0, 23);
+
+    margin-top: 20px;
+ }
+
+       

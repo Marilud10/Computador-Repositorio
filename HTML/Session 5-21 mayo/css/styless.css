@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    }
+body {
+    margin: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 16px;
+    color: #4e283b;
+    background-image: url(../Imagen/1.jpg);
+    }
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #6d2d52;
+    color: white;
+    }
+.hero h1 {
+    margin: 5px;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    }
+.hero p {
+    font-size: 18px;
+    line-height: 1.6; 
+}
+
+
+.container {
+    width: 92%;
+    max-width: 900px;
+    margin: 32px auto;
+    }
+
+.card {
+    background-color: rgb(253, 241, 246);
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #dbeafe;
+    border-radius: 18px;
+    }
+.card h2 {
+    margin-top: 0;
+    color: #642952;
+    font-style: italic;
+    }
+.card p {
+    line-height: 1.7;
+    font-family:'Times New Roman', Times, serif;
+    }
+.intro {
+    text-align: center;
+    }
+
+
+
+.link {
+    color: #f28cff;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+    }
+
+
+
+
+.skills-list {
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 20px;
+    line-height: 1.8;
+    }
+.skills-list li {
+    margin-bottom: 8px;
+    }
+.skills-list li::marker {
+    color: #d81daf;
+    }
+
+
+
+
+.progress-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    }
+.progress-table th, .progress-table td {
+    border: 2px solid #9c517a;
+    padding: 12px;
+    text-align: left;
+    }
+.progress-table th {
+    background-color: #6e0c42;
+    color: white;
+    }
+.progress-table tr:nth-child(even) {
+    background-color: #f3f4f6;}
+
+
+
+
+.info-box {
+    border-left: 6px solid #d81d90;
+    }
+.scroll-box {
+    max-height: 120px;
+    overflow: auto;
+    padding: 16px;
+    border: 1px solid #dbd1d8;
+    border-radius: 12px;
+    background-color: #fbf9fb;
+    }
+
+
+
+
+
+.footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #0f172a;
+    color: white;
+}
+
+   
