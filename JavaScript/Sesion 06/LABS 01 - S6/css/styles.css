@@ -1,0 +1,114 @@
+body {
+    background-color: rgb(252, 239, 248);
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: rgb(250, 210, 230);
+    border: 2px solid #7c0030;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#btnTextContent {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+#btnInnerHTML {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+#btnLimpiar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#btnAlternar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#btnVerificar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+
+}
+
+#btnReemplazarClase {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #e51e6a;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+
+}
+
+
+
+
+
+
+
+
+
+.resultado-texto {
+    background-color: #e0e7fe;
+    border-left: 5px solid #b80792;
+    color: #0f172a;
+}
+
+.resultado-html {
+    background-color: #dcfce7;
+    border-left: 5px solid #16a34a;
+    color: #14532d;
+}
+
+.resultado-limpio {
+    background-color: #f8fafc;
+    border-left: 5px solid #94a3b8;
+    color: #475569;
+}
+
+.oculto {
+    display: none; }

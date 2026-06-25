@@ -1,0 +1,135 @@
+body{
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #f8d7e8, #d8e8ff);
+    min-height: 100vh;
+}
+
+main{
+    max-width: 900px;
+    margin: auto;
+
+    background-color: white;
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+header{
+    text-align: center;
+}
+
+h1{
+    color: #444;
+    margin-bottom: 25px;
+}
+
+button{
+    margin: 5px;
+    padding: 12px 18px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #ff7eb3,
+        #ff758c
+    );
+
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all .3s ease;
+
+    box-shadow: 0 5px 15px rgba(255,117,140,.4);
+}
+
+button:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(255,117,140,.6);
+}
+
+section{
+    margin-top: 40px;
+}
+
+h2{
+    text-align: center;
+    color: #555;
+}
+
+#contenedor-productos{
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.producto{
+    background: #f9f9f9;
+
+    padding: 20px;
+
+    border-left: 6px solid #ff758c;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    transition: .3s;
+}
+
+.producto:hover{
+    transform: scale(1.02);
+
+    background: #fff0f5;
+}
+
+.producto-destacado {
+    background: #f9f9f9;
+
+    padding: 20px;
+
+    border-left: 6px solid #ff758c;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    transition: .3s;
+}
+
+.producto-destacado:hover{
+    transform: scale(1.02);
+
+    background: #fff0f5;
+}
+
+.mensaje {
+    background: #f9f9f9;
+
+    padding: 20px;
+
+    border-left: 6px solid #ff758c;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    transition: .3s;
+}
+
+.mensaje:hover{
+    transform: scale(1.02);
+
+    background: #fff0f5;
+}

@@ -1,0 +1,12 @@
+section {
+    background-color: rgb(207, 255, 253);
+    color: blue;
+    border-radius: 20px;
+    padding: 20px;
+}
+#boton {
+    background-color: rgb(0, 15, 100);
+    color: rgb(208, 208, 255);
+    border-radius: 10px;
+    padding: 1%;
+}

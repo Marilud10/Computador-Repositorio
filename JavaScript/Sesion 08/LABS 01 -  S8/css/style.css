@@ -1,0 +1,205 @@
+button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff758c, #7ee5ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 195, 255, 0.5);
+}
+#btnImagen{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #ff7b9c, #8fd3f4);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#foto{
+    display: block;
+    margin-top: 20px;
+
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+
+    border: 5px solid #8fd3f4;
+    border-radius: 15px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+
+    transition: 0.4s;
+}
+
+#foto:hover{
+    transform: scale(1.05);
+}
+
+#mensaje{
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: hotpink;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input{
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
+button{
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff758c, #7dd3fc);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+body{
+    background: #1e2d63;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+main{
+    max-width: 900px;
+    margin: auto;
+}
+
+section{
+    background: rgb(255, 255, 255);
+    border-radius: 25px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+h1{
+    color: #000;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#ff6b8b,#7dd3fc);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+#mensajeEVENT{
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #aa1eaf;
+}
+
+#foto{
+    display: block;
+    margin: 25px auto;
+    width: 300px;
+    border-radius: 20px;
+    border: 6px solid #7dd3fc;
+    box-shadow: 0 0 25px rgba(125,211,252,.6);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input{
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    font-size: 18px;
+}
+
+input:focus{
+    outline: none;
+    border-color: #7dd3fc;
+}
+
+h2{
+    color: #1e40af;
+    margin-top: 25px;
+}
+
+#listaUsuarios{
+    list-style: none;
+    padding: 0;
+}
+
+#listaUsuarios li{
+    background: #f1f5f9;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 5px solid #7dd3fc;
+    border-radius: 10px;
+}
